@@ -15,7 +15,7 @@ export default function LinkCard({ id, title, url }: Props) {
       onAuxClick={(event) => {
         if (event.button === 1) track(); // 마우스 가운데 버튼으로 새 탭 열기
       }}
-      className="flex min-h-14 w-full items-center justify-center rounded-2xl border border-emerald-900/15 bg-white px-5 py-3 text-center font-medium transition-colors hover:border-emerald-700 hover:bg-emerald-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 dark:border-emerald-100/15 dark:bg-emerald-950 dark:hover:border-emerald-400 dark:hover:bg-emerald-900"
+      className="flex min-h-16 w-full items-center justify-center rounded-3xl border border-white/70 bg-white/40 px-6 py-4 text-center font-semibold shadow-[inset_0_1px_0_rgb(255_255_255/0.8),0_10px_28px_-14px_rgb(122_62_30/0.35)] backdrop-blur-xl transition-colors duration-200 hover:bg-white/65 focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-ink dark:border-white/15 dark:bg-white/8 dark:shadow-[inset_0_1px_0_rgb(255_255_255/0.12),0_10px_28px_-14px_rgb(0_0_0/0.6)] dark:hover:bg-white/14 dark:focus-visible:outline-cream"
     >
       {title}
     </a>

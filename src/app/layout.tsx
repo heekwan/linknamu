@@ -16,9 +16,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="ko" suppressHydrationWarning>
       <head>
+        <link
+          rel="stylesheet"
+          href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+        />
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body className="min-h-dvh bg-emerald-50 text-emerald-950 antialiased dark:bg-[#04150f] dark:text-emerald-50">
+      <body className="min-h-dvh font-sans text-ink antialiased dark:text-cream">
         {children}
       </body>
     </html>

@@ -12,4 +12,5 @@ export const links = [
   { id: "github", title: "GitHub", url: "https://github.com/heekwan" },
   { id: "blog", title: "Blog", url: "https://blog.naver.com/martin87" },
   { id: "instagram", title: "Instagram", url: "https://www.instagram.com/heekwanson" },
+  { id: "email", title: "Email", url: "mailto:heekwan.son@gmail.com" },
 ];

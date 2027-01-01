@@ -2,10 +2,37 @@
 
 @custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
 
-:root {
-  color-scheme: light;
+@theme {
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --color-ink: #3d2a20;
+  --color-cream: #fff6e9;
 }
 
+:root {
+  color-scheme: light;
+  background-color: #fff6e9;
+  --backdrop:
+    radial-gradient(60rem 40rem at 85% 75%, #ffc5a3 0%, transparent 65%),
+    radial-gradient(45rem 35rem at 10% 45%, #ffe3bd 0%, transparent 65%),
+    linear-gradient(170deg, #fffaf0 0%, #ffeedd 50%, #ffdcc5 100%);
+}
+
+/* 어두운 화면은 해가 진 뒤의 따뜻한 갈색 */
 :root[data-theme="dark"] {
   color-scheme: dark;
+  background-color: #211713;
+  --backdrop:
+    radial-gradient(60rem 40rem at 85% 80%, #6b3d2b 0%, transparent 65%),
+    radial-gradient(45rem 35rem at 10% 40%, #46291f 0%, transparent 65%),
+    linear-gradient(170deg, #211713 0%, #2b1c17 50%, #3a241b 100%);
+}
+
+/* background-attachment: fixed가 iOS에서 동작하지 않아 고정된 층으로 깐다. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--backdrop);
 }
